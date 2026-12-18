@@ -11,7 +11,10 @@ FINAL FANTASY RESONANCE · FINAL FANTASY TACTICS - The Ivalice Chronicles · FIN
   <a href="https://www.patreon.com/cw/sugiworkshop">♥ Support on Patreon</a>
 </p>
 
-<p align="center"><a href="https://www.youtube.com/watch?v=r-ur6DMAC4g"><img src="https://img.youtube.com/vi/r-ur6DMAC4g/maxresdefault.jpg" width="720" alt="Machina Junction on YouTube"></a></p>
+<h3 align="center">▶ See it in action</h3>
+
+<p align="center"><a href="https://www.youtube.com/watch?v=r-ur6DMAC4g" title="Watch Machina Junction on YouTube"><img src="docs/video-thumbnail.jpg" width="800" alt="Watch the Machina Junction video on YouTube"></a><br>
+<sub>Click the picture to watch the video on YouTube</sub></p>
 
 ---
 
