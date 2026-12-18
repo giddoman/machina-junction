@@ -1,0 +1,5 @@
+node_modules/
+dist/
+tools/__pycache__/
+src/ui/sounds/*.mp3
+*.log

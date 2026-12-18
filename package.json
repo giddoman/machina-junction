@@ -1,0 +1,80 @@
+{
+  "name": "machina-junction",
+  "productName": "Machina Junction",
+  "version": "0.12.0",
+  "displayVersion": "0.12",
+  "releaseStage": "ALPHA",
+  "description": "One-click mod manager for Final Fantasy games",
+  "main": "src/main.js",
+  "author": "Sugi Workshop",
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "test": "node test/core.test.js && node test/i18n.test.js && node test/deck.test.js",
+    "dist": "electron-builder --win dir --x64 --publish never && node tools/pack-win.js",
+    "dist:linux": "electron-builder --linux AppImage --x64 --publish never"
+  },
+  "dependencies": {
+    "7zip-bin": "^5.2.0",
+    "node-unrar-js": "^2.0.2"
+  },
+  "devDependencies": {
+    "electron": "^45.5.0",
+    "electron-builder": "^26.18.0"
+  },
+  "build": {
+    "appId": "com.sugiworkshop.machinajunction",
+    "productName": "Machina Junction",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "src/**/*",
+      "build/icon.png",
+      "package.json",
+      "!node_modules/7zip-bin/mac/**",
+      "!node_modules/7zip-bin/win/ia32/**",
+      "!node_modules/7zip-bin/win/arm64/**",
+      "!node_modules/7zip-bin/linux/ia32/**",
+      "!node_modules/7zip-bin/linux/arm/**",
+      "!node_modules/7zip-bin/linux/arm64/**"
+    ],
+    "asarUnpack": [
+      "node_modules/7zip-bin/win/x64/**",
+      "node_modules/7zip-bin/linux/x64/**"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "dir",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.png",
+      "files": [
+        "!node_modules/7zip-bin/linux/**"
+      ]
+    },
+    "linux": {
+      "target": [
+        {
+          "target": "AppImage",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.png",
+      "category": "Game",
+      "synopsis": "Mod manager for Final Fantasy games",
+      "files": [
+        "!node_modules/7zip-bin/win/**"
+      ],
+      "artifactName": "MachinaJunction-v0.12-alpha-x86_64.AppImage"
+    },
+    "publish": null
+  }
+}

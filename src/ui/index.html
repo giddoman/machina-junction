@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; script-src 'self'">
+<title>Machina Junction</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<svg class="rune rune-a" width="620" height="620" viewBox="0 0 620 620" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="310" cy="310" r="300"/><circle cx="310" cy="310" r="262"/><circle cx="310" cy="310" r="170"/><circle cx="310" cy="310" r="74"/><path d="M310 10v600M10 310h600M98 98l424 424M522 98L98 522"/><circle cx="310" cy="48" r="20"/><circle cx="310" cy="572" r="20"/><circle cx="48" cy="310" r="20"/><circle cx="572" cy="310" r="20"/></g></svg>
+<svg class="rune rune-b" width="80" height="340" viewBox="0 0 80 340" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="40" cy="40" r="34"/><circle cx="40" cy="40" r="18"/><circle cx="40" cy="170" r="34"/><path d="M26 170q14-20 28 0t-28 0"/><circle cx="40" cy="300" r="34"/><path d="M40 74v62M40 204v62"/></g></svg>
+
+<header id="titlebar">
+  <svg class="brand-mark" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8l5.6 7.2L12 22.2 6.4 9z" fill="none" stroke="#e8c869" stroke-width="1.6"/><path d="M6.4 9h11.2M12 1.8v20.4" stroke="#e8c869" stroke-width="1.1" opacity=".7"/></svg>
+  <span class="brand">MACHINA <b>JUNCTION</b></span>
+  <span class="ver" id="ver">v0.10 (ALPHA)</span>
+  <button class="sound-btn" id="soundBtn" data-act="sound" aria-label="Menu sounds"></button>
+  <div class="lang-wrap"><button class="lang-btn" id="langBtn" data-act="langMenu" aria-haspopup="menu" aria-expanded="false"></button><div class="lang-menu" id="langMenu" role="menu" hidden></div></div>
+</header>
+
+<div id="help"><span class="help-tag">Help</span><span id="helptext">Select a game, then drop a mod onto the window to install it.</span></div>
+
+<div id="shell">
+  <aside id="side"></aside>
+  <main id="main"></main>
+</div>
+
+<div id="drop" hidden><div class="drop-card"><div class="drop-ic"></div><div class="drop-title">Drop to install</div><div class="drop-sub" id="dropsub"></div></div></div>
+<div id="busy" hidden><div class="busy-card"><div class="busy-text" id="busytext">Working…</div><div class="bar"><i id="busybar"></i></div></div></div>
+<div id="toast" hidden></div>
+
+<script src="icons.js"></script>
+<script src="sounds.js"></script>
+<script src="i18n.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
