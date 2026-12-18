@@ -11,7 +11,7 @@ FINAL FANTASY RESONANCE · FINAL FANTASY TACTICS - The Ivalice Chronicles · FIN
 
 ## Video
 
-<!-- VIDEO -->
+<p align="center"><a href="https://www.youtube.com/watch?v=r-ur6DMAC4g"><img src="https://img.youtube.com/vi/r-ur6DMAC4g/maxresdefault.jpg" width="720" alt="Machina Junction video on YouTube"></a><br><a href="https://www.youtube.com/watch?v=r-ur6DMAC4g">▶ Watch Machina Junction in action on YouTube</a></p>
 
 ## What it does
 
@@ -38,7 +38,7 @@ This repository holds the source code; it has no release builds.
 You need Windows 10/11, [Node.js 20+](https://nodejs.org) and Git. In PowerShell:
 
 ```powershell
-git clone https://github.com/__REPO__.git
+git clone https://github.com/giddoman/machina-junction.git
 cd machina-junction
 npm ci
 npm test            # core, language and Steam Deck tests
