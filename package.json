@@ -1,8 +1,8 @@
 {
   "name": "machina-junction",
   "productName": "Machina Junction",
-  "version": "0.12.0",
-  "displayVersion": "0.12",
+  "version": "0.13.0",
+  "displayVersion": "0.13",
   "releaseStage": "ALPHA",
   "description": "One-click mod manager for Final Fantasy games",
   "main": "src/main.js",
@@ -73,7 +73,7 @@
       "files": [
         "!node_modules/7zip-bin/win/**"
       ],
-      "artifactName": "MachinaJunction-v0.12-alpha-x86_64.AppImage"
+      "artifactName": "MachinaJunction-v0.13-alpha-x86_64.AppImage"
     },
     "publish": null
   }

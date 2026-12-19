@@ -50,7 +50,7 @@
   const ok = (data) => Promise.resolve({ ok: true, data });
   window.mj = {
     call(ch, ...a) {
-      if (ch === 'version') return ok('0.12 (ALPHA)');
+      if (ch === 'version') return ok('0.13 (ALPHA)');
       if (ch === 'state') return ok(JSON.parse(JSON.stringify(state)));
       if (ch === 'toggle') { const g = state.games.find((x) => x.id === a[0]); const m = g.mods.find((x) => x.id === a[1]); m.enabled = a[2]; return ok(); }
       if (ch === 'reorder') { const g = state.games.find((x) => x.id === a[0]); a[1].forEach((id, i) => { g.mods.find((m) => m.id === id).order = i + 1; }); return ok(); }

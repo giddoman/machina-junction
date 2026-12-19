@@ -366,11 +366,10 @@ function frameworksPage(g) {
       <span class="status ${f.ok ? 'ok' : 'no'}">${t(f.ok ? 'Installed' : (f.optional ? 'Optional' : 'Missing'))}</span></div>`).join('');
   const allOk = g.frameworks.every((f) => f.ok);
   const deckFft = g.id === 'fft' && !!g.deck;
-  const needsGuide = g.frameworks.some((f) => f.deckSetup && !f.ok);
   return header(t('Frameworks'), t('What {game} mods need to run', { game: g.short })) + `<div class="glass page">
     <p class="lead">${t(g.id === 'ff7r' ? 'Pak, Dress Code and DLL mods work on their own. Engine.ini tweaks need FFVIIHook by emoose.' : g.id === 'ffr' ? 'Pak, DLL and Engine.ini mods work on their own. Script mods need UE4SS.' : deckFft ? "On Steam Deck, Reloaded-II runs inside FFT's Proton folder. In Reloaded-II, open FFT, go to Advanced Tools and press Deploy ASI Loader once. After that, Launch starts the game with your mods through Steam." : "Every FFT mod runs through Reloaded-II with Nenkai's FFT Mod Loader. Machina Junction sets them up and drives them in the background, so you never have to open Reloaded-II yourself.")}</p>
     ${cards}
-    ${g.frameworks.some((f) => f.auto !== false) && !needsGuide ? `<button class="btn ${allOk ? '' : 'gold'}" data-act="setup" ${g.found ? '' : 'disabled'}>${icon(allOk ? 'refresh' : 'install', 16)}${t(allOk ? 'Check & repair' : "Install what's missing")}</button>` : ''}
+    ${g.frameworks.some((f) => f.auto !== false) ? `<button class="btn ${allOk ? '' : 'gold'}" data-act="setup" ${g.found ? '' : 'disabled'}>${icon(allOk ? 'refresh' : 'install', 16)}${t(allOk ? 'Check & repair' : "Install what's missing")}</button>` : ''}
     ${g.frameworks.filter((f) => f.url && !f.ok).map((f) => `<button class="btn gold" data-act="url" data-url="${esc(f.url)}">${icon('external', 16)}${esc(f.deckSetup ? t('Open the guide') : t('Get {name} on Nexus', { name: f.name }))}</button>`).join(' ')}
     ${deckFft && !g.deck.needed.length ? '' : deckSection(g)}
   </div>`;
@@ -393,6 +392,7 @@ function settingsPage() {
 
 /* Patch notes: broad strokes only, for every user. Entries newer than the running build stay hidden. */
 const PATCH_NOTES = [
+  ['0.13', ['Added Brazilian Portuguese.', "Steam Deck: the FFT Frameworks page always shows Install what's missing, and explains what to do if Reloaded-II isn't set up yet.", 'Language names in the language menu no longer wrap onto two lines.']],
   ['0.12', ['FF: Resonance: .ffrspack mod packs now install by dropping them onto the window, with their name, author and version.', 'Pak mods that come without their .pak file get one added automatically.', 'The About page links to the official download page on Nexus Mods.', 'Added Korean, French and Russian.',
       'Steam Deck support (experimental): a Linux build that finds your games in Steam, including on an SD card, puts settings mods into the right Proton folder and shows the launch option DLL mods need.']],
   ['0.11', ['Added Spanish.', 'Press Esc anywhere to return to the home screen.', 'New sounds for launching a game, installing a mod and turning mods on.', 'Patch notes added to the About page.']],

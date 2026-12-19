@@ -13,12 +13,13 @@
     { id: 'de', name: 'Deutsch', short: 'DE', html: 'de' },
     { id: 'fr', name: 'Français', short: 'FR', html: 'fr' },
     { id: 'es', name: 'Español', short: 'ES', html: 'es' },
+    { id: 'pt', name: 'Português (BR)', short: 'PT', html: 'pt-BR' },
     { id: 'ru', name: 'Русский', short: 'RU', html: 'ru' },
   ];
 
   // The app name stays "Machina Junction" in every language: never translate or transliterate it
   // (test/i18n.test.js checks this).
-  // [english, japanese, chinese, german] (Spanish, Korean, French and Russian are separate lists below)
+  // [english, japanese, chinese, german] (Spanish, Korean, French, Russian and Portuguese are separate lists below)
   const T = [
     ['Game', 'ゲーム', '游戏', 'Spiel'],
     ['Menu', 'メニュー', '菜单', 'Menü'],
@@ -255,7 +256,7 @@
     ["Mods need a Steam launch option", "MODにはSteamの起動オプションが必要です", "模组需要 Steam 启动选项", "Mods brauchen eine Steam-Startoption"],
     ["Some of your mods add DLL files. On Steam Deck, Steam has to start {game} with a launch option for them to load.", "一部のMODはDLLファイルを追加します。Steam Deckでは、それらを読み込むためにSteamが起動オプション付きで{game}を起動する必要があります。", "你的部分模组会添加 DLL 文件。在 Steam Deck 上，Steam 必须使用启动选项启动 {game}，这些模组才会加载。", "Einige deiner Mods fügen DLL-Dateien hinzu. Auf dem Steam Deck muss Steam {game} mit einer Startoption starten, damit sie laden."],
     ["Show me", "表示する", "查看", "Zeigen"],
-    ["On Steam Deck, Reloaded-II has to be installed inside the game's Proton folder with Protontricks. Follow Reloaded-II's Linux guide, then come back and press Check & repair.", "Steam Deckでは、Reloaded-IIをProtontricksでゲームのProtonフォルダー内にインストールする必要があります。Reloaded-IIのLinuxガイドに従ってから戻り、「確認と修復」を押してください。", "在 Steam Deck 上，需要用 Protontricks 将 Reloaded-II 安装到游戏的 Proton 文件夹中。请按照 Reloaded-II 的 Linux 指南操作，然后回到这里点击“检查并修复”。", "Auf dem Steam Deck muss Reloaded-II mit Protontricks im Proton-Ordner des Spiels installiert werden. Folge der Linux-Anleitung von Reloaded-II, komm dann zurück und klicke auf „Prüfen & reparieren“."],
+    ["On Steam Deck, Reloaded-II has to be installed inside the game's Proton folder with Protontricks. Follow Reloaded-II's Linux guide, then come back and press Install what's missing.", "Steam Deckでは、Reloaded-IIをProtontricksでゲームのProtonフォルダー内にインストールする必要があります。Reloaded-IIのLinuxガイドに従ってから戻り、「足りないものをインストール」を押してください。", "在 Steam Deck 上，需要用 Protontricks 将 Reloaded-II 安装到游戏的 Proton 文件夹中。请按照 Reloaded-II 的 Linux 指南操作，然后回到这里点击“安装缺失的组件”。", "Auf dem Steam Deck muss Reloaded-II mit Protontricks im Proton-Ordner des Spiels installiert werden. Folge der Linux-Anleitung von Reloaded-II, komm dann zurück und klicke auf „Fehlendes installieren“."],
     ["Open the guide", "ガイドを開く", "打开指南", "Anleitung öffnen"],
     ["On Steam Deck, Reloaded-II runs inside FFT's Proton folder. In Reloaded-II, open FFT, go to Advanced Tools and press Deploy ASI Loader once. After that, Launch starts the game with your mods through Steam.", "Steam Deckでは、Reloaded-IIはFFTのProtonフォルダー内で動作します。Reloaded-IIでFFTを開き、Advanced Toolsで「Deploy ASI Loader」を一度押してください。その後は「起動」でSteam経由でMOD入りのゲームが始まります。", "在 Steam Deck 上，Reloaded-II 在 FFT 的 Proton 文件夹中运行。在 Reloaded-II 中打开 FFT，进入 Advanced Tools 并点击一次 Deploy ASI Loader。之后，“启动”会通过 Steam 带着你的模组启动游戏。", "Auf dem Steam Deck läuft Reloaded-II im Proton-Ordner von FFT. Öffne in Reloaded-II FFT, geh zu Advanced Tools und klicke einmal auf Deploy ASI Loader. Danach startet „STARTEN“ das Spiel über Steam mit deinen Mods."],
   ];
@@ -480,7 +481,7 @@
     "Los mods necesitan una opción de inicio de Steam",
     "Algunos de tus mods añaden archivos DLL. En Steam Deck, Steam tiene que iniciar {game} con una opción de inicio para que se carguen.",
     "Mostrar",
-    "En Steam Deck, Reloaded-II tiene que instalarse dentro de la carpeta de Proton del juego con Protontricks. Sigue la guía de Linux de Reloaded-II y luego vuelve y pulsa «Comprobar y reparar».",
+    "En Steam Deck, Reloaded-II tiene que instalarse dentro de la carpeta de Proton del juego con Protontricks. Sigue la guía de Linux de Reloaded-II y luego vuelve y pulsa «Instalar lo que falta».",
     "Abrir la guía",
     "En Steam Deck, Reloaded-II funciona dentro de la carpeta de Proton de FFT. En Reloaded-II, abre FFT, ve a Advanced Tools y pulsa Deploy ASI Loader una vez. Después, «JUGAR» inicia el juego con tus mods a través de Steam."
     ];
@@ -705,7 +706,7 @@
     "모드에 Steam 실행 옵션이 필요합니다",
     "일부 모드가 DLL 파일을 추가합니다. Steam Deck에서는 이 모드들이 로드되려면 Steam이 실행 옵션으로 {game}을(를) 시작해야 합니다.",
     "보기",
-    "Steam Deck에서는 Protontricks로 Reloaded-II를 게임의 Proton 폴더 안에 설치해야 합니다. Reloaded-II의 Linux 가이드를 따른 다음 돌아와서 '확인 및 복구'를 누르세요.",
+    "Steam Deck에서는 Protontricks로 Reloaded-II를 게임의 Proton 폴더 안에 설치해야 합니다. Reloaded-II의 Linux 가이드를 따른 다음 돌아와서 '없는 항목 설치'를 누르세요.",
     "가이드 열기",
     "Steam Deck에서는 Reloaded-II가 FFT의 Proton 폴더 안에서 실행됩니다. Reloaded-II에서 FFT를 열고 Advanced Tools에서 Deploy ASI Loader를 한 번 누르세요. 그다음부터는 '실행'을 누르면 Steam을 통해 모드와 함께 게임이 시작됩니다."
   ];
@@ -928,7 +929,7 @@
     "Les mods ont besoin d'une option de lancement Steam",
     "Certains de vos mods ajoutent des fichiers DLL. Sur Steam Deck, Steam doit lancer {game} avec une option de lancement pour qu'ils se chargent.",
     "Afficher",
-    "Sur Steam Deck, Reloaded-II doit être installé dans le dossier Proton du jeu avec Protontricks. Suivez le guide Linux de Reloaded-II, puis revenez et appuyez sur « Vérifier et réparer ».",
+    "Sur Steam Deck, Reloaded-II doit être installé dans le dossier Proton du jeu avec Protontricks. Suivez le guide Linux de Reloaded-II, puis revenez et appuyez sur « Installer ce qui manque ».",
     "Ouvrir le guide",
     "Sur Steam Deck, Reloaded-II fonctionne dans le dossier Proton de FFT. Dans Reloaded-II, ouvrez FFT, allez dans Advanced Tools et appuyez une fois sur Deploy ASI Loader. Ensuite, « LANCER » démarre le jeu avec vos mods via Steam."
   ];
@@ -1151,9 +1152,234 @@
     "Модам нужен параметр запуска Steam",
     "Некоторые ваши моды добавляют DLL-файлы. На Steam Deck Steam должен запускать {game} с параметром запуска, чтобы они загрузились.",
     "Показать",
-    "На Steam Deck Reloaded-II нужно установить в папку Proton игры с помощью Protontricks. Следуйте руководству Reloaded-II для Linux, затем вернитесь и нажмите «Проверить и исправить».",
+    "На Steam Deck Reloaded-II нужно установить в папку Proton игры с помощью Protontricks. Следуйте руководству Reloaded-II для Linux, затем вернитесь и нажмите «Установить недостающее».",
     "Открыть руководство",
     "На Steam Deck Reloaded-II работает в папке Proton игры FFT. В Reloaded-II откройте FFT, перейдите в Advanced Tools и один раз нажмите Deploy ASI Loader. После этого «ЗАПУСК» запускает игру с модами через Steam."
+  ];
+
+  // Brazilian Portuguese (same order as T).
+  const PT = [
+    "Jogo",
+    "Menu",
+    "Menu principal",
+    "Não encontrado",
+    "{n} mod",
+    "{n} mods",
+    "{game} · pasta do jogo ainda não encontrada",
+    "Apoie no Patreon",
+    "Apoie o Machina Junction no Patreon.",
+    "Som ligado",
+    "Som desligado",
+    "Liga ou desliga os sons do menu.",
+    "Muda o idioma do app.",
+    "Idioma",
+    "Mods",
+    "Instalar mod",
+    "Ordem de carregamento",
+    "Pastas de mods",
+    "Frameworks",
+    "Configurações",
+    "Sobre",
+    "Ligue ou desligue mods, veja quem os criou ou remova-os.",
+    "Solte arquivos de mods aqui ou escolha nas suas pastas de mods.",
+    "Escolha qual mod pak vence quando dois deles mudam a mesma coisa.",
+    "Pastas onde você guarda os mods baixados. Os arquivos delas aparecem prontos para instalar.",
+    "Os carregadores que os mods precisam: UE4SS, Reloaded-II e o FFT Mod Loader.",
+    "Pastas dos jogos e onde o Machina Junction guarda os arquivos dele.",
+    "Versão, créditos e apoio.",
+    "{game} ainda não foi encontrado",
+    "O Machina Junction procura nas suas bibliotecas da Steam. Se o jogo estiver em outro lugar, indique a pasta dele.",
+    "Encontrar automaticamente",
+    "Escolher pasta…",
+    "Ajustes de Engine.ini precisam do FFVIIHook",
+    "O FF7 Rebirth só lê o Engine.ini com o FFVIIHook instalado. Baixe no Nexus e solte o arquivo nesta janela.",
+    "Baixar FFVIIHook",
+    "O UE4SS não está instalado",
+    "Mods de script precisam dele. Um clique baixa a versão oficial.",
+    "O modding de FFT ainda não está configurado",
+    "Um clique baixa o Reloaded-II e o FFT Mod Loader do Nenkai e conecta os dois ao jogo.",
+    "Instalar UE4SS",
+    "Configurar agora",
+    "Há mods ligados em {a} e em {b}",
+    "Ter mods de Resonance ligados ao mesmo tempo que mods de Rebirth pode causar problemas. Se algo quebrar, desligue primeiro os mods do outro jogo.",
+    "Ocultar este aviso",
+    "por {name}",
+    "Autor não informado",
+    "Essencial",
+    "Precisa de {list}",
+    "Outros mods precisam deste",
+    "Obrigatório",
+    "Ligado",
+    "Desligado",
+    "Ligado. As mudanças valem na próxima vez que o jogo abrir.",
+    "Desligado.",
+    "Mostrar detalhes de {name}",
+    "Framework",
+    "Mod pak",
+    "Script UE4SS",
+    "Mod DLL",
+    "Ajuste de Engine.ini",
+    "Mod de código",
+    "Mod de arquivos",
+    "Mod do Dress Code",
+    "Todos",
+    "Scripts",
+    "Mods de código",
+    "Mods de arquivos",
+    "Mostra todos os mods.",
+    "Mostra só: {type}.",
+    "Nenhum mod selecionado",
+    "Escolha um mod para ver quem o criou e onde ele está instalado.",
+    "Desligado — outros mods não vão funcionar",
+    "Quem criou este mod?",
+    "Nome do autor",
+    "Salvar autor",
+    "Criado por",
+    "Editar autor",
+    "Adicione ou corrija o crédito do autor.",
+    "Status",
+    "Versão",
+    "Não informado",
+    "Instala em",
+    "Observação",
+    "Origem",
+    "Abrir a página deste mod no Nexus.",
+    "Abrir a página de mods do jogo no Nexus.",
+    "Ver no Nexus",
+    "Abrir pasta",
+    "Confirmar",
+    "Desinstalar",
+    "Nada aqui",
+    "Nenhum mod instalado ainda",
+    "Nenhum mod corresponde a este filtro.",
+    "Baixe um mod no Nexus e solte o .zip nesta janela.",
+    "Escolher arquivos…",
+    "Explorar o Nexus",
+    "Buscar",
+    "Buscar mods ou autores",
+    "Escolha arquivos de mods no seu PC ou solte-os em qualquer lugar da janela.",
+    "Adicionar",
+    "Tipos de mod",
+    "Mods instalados",
+    "Mod",
+    "Ativo",
+    "Pasta do jogo",
+    "de {n} ativos",
+    "Inicia {game} com os seus mods.",
+    "JOGAR",
+    "via {x}",
+    "Gerenciado pelo Reloaded-II",
+    "Os mods de FFT são ordenados pelo Reloaded-II, que o Machina Junction executa para você. Mods que dependem uns dos outros carregam na ordem certa automaticamente.",
+    "{name} carrega em #{i} de {n}.",
+    " É o último mod ligado, então vence qualquer conflito.",
+    "Vence conflitos",
+    "Mover {name} para cima",
+    "Mover {name} para baixo",
+    "Quando dois mods pak mudam a mesma coisa — como duas roupas para o mesmo personagem — <b>vence o que estiver mais abaixo na lista</b>. Os mods carregam de cima para baixo.",
+    "Nenhum mod pak ainda",
+    "Os mods pak que você instalar aparecem aqui para você ordená-los.",
+    "Instalado",
+    "Reinstalar",
+    "Instalar",
+    "Instala em {game}",
+    "Solte arquivos de mods aqui",
+    ".zip, .7z, .rar ou .ffrspack do Nexus, ou arquivos .pak / .dll / Engine.ini soltos",
+    "Das suas pastas de mods",
+    "Ainda não há arquivos .zip, .7z, .rar ou .ffrspack nas suas pastas de mods.",
+    "Adicione a pasta para onde você baixa mods, e os novos downloads aparecem aqui prontos para instalar.",
+    "Adicionar uma pasta de mods…",
+    "{n} arquivo compactado",
+    "{n} arquivos compactados",
+    "Pasta não encontrada",
+    "Remover pasta da lista",
+    "Pastas onde você guarda os mods baixados",
+    "Adicionar pasta",
+    "Nenhuma pasta de mods ainda",
+    "Adicione sua pasta Downloads (ou onde você salva mods) e cada .zip, .7z, .rar ou .ffrspack dela aparece aqui.",
+    "Opcional",
+    "Faltando",
+    "O que os mods de {game} precisam para rodar",
+    "Mods pak, Dress Code e DLL funcionam sozinhos. Ajustes de Engine.ini precisam do FFVIIHook do emoose.",
+    "Mods pak, DLL e Engine.ini funcionam sozinhos. Mods de script precisam do UE4SS.",
+    "Todo mod de FFT roda pelo Reloaded-II com o FFT Mod Loader do Nenkai. O Machina Junction configura e controla os dois em segundo plano, então você nunca precisa abrir o Reloaded-II.",
+    "Verificar e reparar",
+    "Instalar o que falta",
+    "Baixar {name} no Nexus",
+    "Instalado ao lado do jogo",
+    "Necessário para mods de script. Um clique instala pelo GitHub.",
+    "Só é necessário para ajustes de Engine.ini. Baixe no Nexus e solte o arquivo nesta janela.",
+    "Instalado pelo Machina Junction",
+    "Usando o seu Reloaded-II existente",
+    "Roda os mods de FFT em segundo plano. Um clique baixa a versão oficial.",
+    "Todo mod de FFT precisa dele. Um clique baixa pelo GitHub.",
+    "Pastas dos jogos e dados do app",
+    "Pastas dos jogos",
+    "Encontradas automaticamente nas suas bibliotecas da Steam. Mude se o seu jogo estiver em outro lugar.",
+    "Abrir pasta do jogo",
+    "Mudar…",
+    "Procurar jogos de novo",
+    "Dados do app",
+    "Onde o Machina Junction guarda os arquivos dos mods instalados e as configurações.",
+    "Abrir pasta de dados",
+    "Versão {v}",
+    "Um gerenciador de mods de um clique para jogos de Final Fantasy. Grátis.",
+    "Suíte de mods criada por <b>Sugi</b>.",
+    "Software original",
+    "O Machina Junction é um app próprio, escrito do zero. Não é cópia nem fork de nenhum outro gerenciador de mods e não contém código deles. Ele baixa as ferramentas oficiais abaixo das páginas de lançamento delas quando um jogo precisa, e funciona junto com elas.",
+    "Funciona com",
+    "por Sewer56 — roda os mods de FFT, versão oficial sem modificações",
+    "por Nenkai — versão oficial sem modificações",
+    "pela equipe do UE4SS — roda os mods de script de Resonance, versão oficial sem modificações",
+    "por emoose — faz o FF7 Rebirth ler o Engine.ini, baixado por você no Nexus",
+    "Notas de atualização",
+    "O que mudou em cada versão.",
+    "Atual",
+    "Versão alfa",
+    "O Machina Junction ainda está em versão alfa, então você pode encontrar bugs. Faça backup dos seus saves antes de usar mods e relate qualquer problema.",
+    "Versão alfa: você pode encontrar bugs.",
+    "Sem afiliação",
+    "Não é afiliado nem endossado pela Square Enix. FINAL FANTASY é uma marca registrada da Square Enix.",
+    "{game} · solte um mod na janela para instalar. Esc sempre traz você de volta para cá.",
+    "{game} · solte um mod na janela para instalar.",
+    "Defina primeiro a pasta do jogo {game}.",
+    "Instalando…",
+    "Instalado: {list}",
+    "Desligar {name}?",
+    " {n} outro mod está ligado agora.",
+    " {n} outros mods estão ligados agora.",
+    " Você pode ligar de novo a qualquer momento.",
+    "Desligar mesmo assim",
+    "Manter ligado",
+    "{name} desligado",
+    "{name} ligado",
+    "Procurando nas suas bibliotecas da Steam…",
+    "{game} encontrado",
+    "Jogo não encontrado — escolha a pasta dele",
+    "Pasta do jogo salva",
+    "Configurando…",
+    "Tudo pronto",
+    "Iniciando {game}…",
+    "Crédito salvo",
+    "Removendo…",
+    "{name} removido",
+    "Algo deu errado ao iniciar",
+    "Solte para instalar",
+    "Download oficial",
+    "Baixe o Machina Junction e as atualizações dele somente na página do Nexus Mods. Cópias em outros sites não são verificadas.",
+    "Abrir a página no Nexus",
+    "Opções de inicialização no Steam Deck",
+    "No Steam Deck, mods que adicionam arquivos DLL só carregam se a Steam iniciar {game} com esta opção de inicialização. Na Steam, abra as Propriedades do jogo e cole em Opções de inicialização.",
+    "Copiar",
+    "Copiado",
+    "Definida na Steam",
+    "Ainda não definida",
+    "Nenhuma opção de inicialização necessária agora.",
+    "Os mods precisam de uma opção de inicialização da Steam",
+    "Alguns dos seus mods adicionam arquivos DLL. No Steam Deck, a Steam precisa iniciar {game} com uma opção de inicialização para eles carregarem.",
+    "Mostrar",
+    "No Steam Deck, o Reloaded-II precisa ser instalado dentro da pasta do Proton do jogo com o Protontricks. Siga o guia de Linux do Reloaded-II, depois volte aqui e clique em Instalar o que falta.",
+    "Abrir o guia",
+    "No Steam Deck, o Reloaded-II roda dentro da pasta do Proton do FFT. No Reloaded-II, abra o FFT, vá em Advanced Tools e clique em Deploy ASI Loader uma vez. Depois disso, JOGAR inicia o jogo com os seus mods pela Steam."
   ];
 
 
@@ -1177,7 +1403,7 @@
   ];
 
 
-  // The same notes in Korean, French and Russian (same order as ESS).
+  // The same notes in Korean, French, Russian and Portuguese (same order as ESS).
   const ESS_MORE = [
     {
       "ko": [
@@ -1191,6 +1417,10 @@
       "ru": [
         "Всем остальным модам FFT нужен FFT Mod Loader.",
         " Если его выключить, остальные моды не загрузятся."
+      ],
+      "pt": [
+        "Todos os outros mods de FFT precisam do FFT Mod Loader.",
+        " Se ele estiver desligado, seus outros mods não vão carregar."
       ]
     },
     {
@@ -1205,6 +1435,10 @@
       "ru": [
         "Скриптовым модам нужен UE4SS.",
         " Если его выключить, скриптовые моды не будут работать."
+      ],
+      "pt": [
+        "Mods de script precisam do UE4SS.",
+        " Se ele estiver desligado, seus mods de script não vão rodar."
       ]
     },
     {
@@ -1219,15 +1453,19 @@
       "ru": [
         "Для настроек Engine.ini нужен FFVIIHook.",
         " Если его выключить, настройки Engine.ini не будут применяться."
+      ],
+      "pt": [
+        "Ajustes de Engine.ini precisam do FFVIIHook.",
+        " Se ele estiver desligado, seus ajustes de Engine.ini não vão valer."
       ]
     }
   ];
 
-  const DICT = { ja: {}, zh: {}, ko: {}, de: {}, fr: {}, es: {}, ru: {} };
+  const DICT = { ja: {}, zh: {}, ko: {}, de: {}, fr: {}, es: {}, ru: {}, pt: {} };
   for (const [en, ja, zh, de] of T) { DICT.ja[en] = ja; DICT.zh[en] = zh; DICT.de[en] = de; }
   // Keys written as IDS (e.g. LOAD_ORDER_LEAD) carry English text in the second slot.
   const EN_IDS = {};
-  T.forEach((row, i) => { DICT.es[row[0]] = ES[i]; DICT.ko[row[0]] = KO[i]; DICT.fr[row[0]] = FR[i]; DICT.ru[row[0]] = RU[i]; });
+  T.forEach((row, i) => { DICT.es[row[0]] = ES[i]; DICT.ko[row[0]] = KO[i]; DICT.fr[row[0]] = FR[i]; DICT.ru[row[0]] = RU[i]; DICT.pt[row[0]] = PT[i]; });
   for (const row of T) if (/^[A-Z]+_[A-Z_]+$/.test(row[0])) { EN_IDS[row[0]] = row[1]; DICT.ja[row[0]] = row[2]; DICT.zh[row[0]] = row[3]; DICT.de[row[0]] = row[4]; }
   for (const [[b, x], ja, zh, de, es] of ESS) {
     DICT.es[b] = es[0]; DICT.es[b + x] = es[0] + es[1];
@@ -1236,7 +1474,7 @@
     DICT.de[b] = de[0]; DICT.de[b + x] = de[0] + de[1];
   }
   ESS.forEach(([[b, x]], i) => {
-    for (const id of ['ko', 'fr', 'ru']) { const v = ESS_MORE[i][id]; DICT[id][b] = v[0]; DICT[id][b + x] = v[0] + v[1]; }
+    for (const id of ['ko', 'fr', 'ru', 'pt']) { const v = ESS_MORE[i][id]; DICT[id][b] = v[0]; DICT[id][b + x] = v[0] + v[1]; }
   });
 
   function detect() {
@@ -1249,6 +1487,7 @@
     if (nav.startsWith('ko')) return 'ko';
     if (nav.startsWith('fr')) return 'fr';
     if (nav.startsWith('ru')) return 'ru';
+    if (nav.startsWith('pt')) return 'pt';
     return 'en';
   }
 

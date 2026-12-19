@@ -160,7 +160,7 @@ module.exports = {
     if (platform.isLinux && !r) {
       return [
         { id: 'reloaded', name: 'Reloaded-II', ok: false, auto: false, url: LINUX_GUIDE, deckSetup: true,
-          detail: "On Steam Deck, Reloaded-II has to be installed inside the game's Proton folder with Protontricks. Follow Reloaded-II's Linux guide, then come back and press Check & repair." },
+          detail: "On Steam Deck, Reloaded-II has to be installed inside the game's Proton folder with Protontricks. Follow Reloaded-II's Linux guide, then come back and press Install what's missing." },
         { id: 'loader', name: 'FFT Mod Loader by Nenkai', ok: false, detail: 'Every FFT mod needs it. One click downloads it from GitHub.' },
       ];
     }

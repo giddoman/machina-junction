@@ -152,7 +152,7 @@ Machina Junction remembers exactly which files each mod added. When you turn a m
 
 ## Languages
 
-English, 日本語, 中文, 한국어, Deutsch, Français, Español and Русский. Change the language from the flag menu at the top or in **Settings**. The app's name is always Machina Junction.
+English, 日本語, 中文, 한국어, Deutsch, Français, Español, Português (BR) and Русский. Change the language from the flag menu at the top or in **Settings**. The app's name is always Machina Junction.
 
 ## Build from source
 
